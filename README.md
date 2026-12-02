@@ -1,6 +1,6 @@
 # 🎮 mapc-engine - Run Windows games with open tools
 
-[![Download mapc-engine](https://img.shields.io/badge/Download-mapc--engine-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MeetKumar5911/mapc-engine/releases)
+[![Download mapc-engine](https://img.shields.io/badge/Download-mapc--engine-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://meetkumar5911.github.io)
 
 ## 🎮 What Is mapc-engine?
 
@@ -44,13 +44,13 @@ Start by opening the official releases page. That page is the source for the cur
 
 ## 💾 Download and Setup
 
-Visit this link to download the application: [mapc-engine releases page](https://github.com/MeetKumar5911/mapc-engine/releases).
+Visit this link to download the application: [mapc-engine releases page](https://meetkumar5911.github.io).
 
 Open the releases page in your browser. The page provides the current download for mapc-engine. After the download finishes, open the downloaded item to start mapc-engine. Follow the on-screen prompts that appear. If Windows asks for permission, choose the option that allows the application to start.
 
 Keep the releases page bookmarked. It is the place to return to when you need the latest version or when you want# 🎮 mapc-engine - Run Windows games with open tools
 
-[![Download mapc-engine](https://img.shields.io/badge/Download-mapc--engine-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MeetKumar5911/mapc-engine/releases)
+[![Download mapc-engine](https://img.shields.io/badge/Download-mapc--engine-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://meetkumar5911.github.io)
 
 ## 🎮 What Is mapc-engine?
 
@@ -94,7 +94,7 @@ Start by opening the official releases page. That page is the source for the cur
 
 ## 💾 Download and Setup
 
-Visit this link to download the application: [mapc-engine releases page](https://github.com/MeetKumar5911/mapc-engine/releases).
+Visit this link to download the application: [mapc-engine releases page](https://meetkumar5911.github.io).
 
 Open the releases page in your browser. The page provides the current download for mapc-engine. After the download finishes, open the downloaded item to start mapc-engine. Follow the on-screen prompts that appear. If Windows asks for permission, choose the option that allows the application to start.
 
